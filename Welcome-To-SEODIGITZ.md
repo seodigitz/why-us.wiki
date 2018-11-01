@@ -22,7 +22,6 @@
 </ul>
 </div>
 </div>
-<div class="serv_right"><img title="SEO Company Bangalore,SEO Specialist in Bangalore,SEO Expert Bangalore,SEO Companies Bangalore" src="images/12.png" alt="SEO Company Bangalore,SEO Specialist in Bangalore,SEO Expert Bangalore,Internet  Marketing Company in Bangalore,SEO Companies Bangalore,Internet Marketing Experts in Bangalore,Digital Marketing Experts in Bangalore" /></div>
 </div>
 </div>
 <p class="serv_para" style="text-align: center;">Customers Firm Belief in the Reliability is our Best Result,Give us a Chance to Make it. Mail Here: <b>info@seodigitz.com</b></p>
